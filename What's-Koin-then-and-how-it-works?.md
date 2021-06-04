@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://github.com/devrath/didactic-di-koin/blob/main/assets/koindi.png">
+</p>
+
 * Koin is a service locator rather than a dependency injection. 
 * Koin utilizes the power of kotlin. By Kotlin's delegation system for providing the dependencies.
 * In dagger the dagger generates the code for dependencies.
