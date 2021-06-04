@@ -1,3 +1,7 @@
+<p align="center">
+  <img width="550" height="300" src="https://github.com/devrath/didactic-di-koin/blob/main/assets/koin.png">
+</p>
+
 | **`Contents of Wiki`** |
 | ---------------------- |
 | [**`About Dependency Injection`**](https://github.com/devrath/didactic-di-koin/wiki/About-Dependency-Injection) |
